@@ -1,0 +1,11 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,max-content);
+    gap: 10px;
+}
+
+.box{
+    background-color: rgb(231, 231, 24);
+    padding: 10px;
+    width: 250px;
+}
